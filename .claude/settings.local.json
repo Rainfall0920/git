@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git *)",
+      "Bash(winget install *)",
+      "Bash(curl -sL https://github.com/cli/cli/releases/latest/download/gh_2.96.0_windows_amd64.zip -o /tmp/gh.zip)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh_install)",
+      "Bash(powershell.exe *)"
+    ]
+  }
+}
